@@ -32,6 +32,7 @@ Free tools come first in each section. Music and footage licences matter more th
 - [OBS Studio](https://obsproject.com) - Free recording and live streaming.
 - [Riverside](https://riverside.fm) - Records remote interviews in studio quality, each side locally.
 - [Loom](https://www.loom.com) - Quick screen recordings.
+- [YapCam](https://yapcam.cc/teleprompter) - Teleprompter that scrolls with your voice, free in the browser with webcam recording and as an iPhone camera app with an optional paid upgrade.
 
 ## Sound
 
