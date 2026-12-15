@@ -26,6 +26,7 @@ Free tools come first in each section. Music and footage licences matter more th
 - [Final Cut Pro](https://www.apple.com/final-cut-pro/) - Apple's editor.
 - [Adobe Premiere Pro](https://www.adobe.com/products/premiere.html) - The industry's editor, by subscription.
 - [HandBrake](https://handbrake.fr) - Converts and shrinks video files; free.
+- [Orkas](https://orkas.ai/agents/video-studio/) - An open-source desktop app whose built-in VideoStudio edits footage and adds captions, with separate model costs where applicable.
 
 ## Recording
 
