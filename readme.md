@@ -19,6 +19,8 @@ Free tools come first in each section. Music and footage licences matter more th
 ## Editing video
 
 - [DaVinci Resolve](https://www.blackmagicdesign.com/products/davinciresolve) - A professional editor with colour and sound tools; the standard edition is free.
+- [Hookcut](https://github.com/CancelYourSaas/hookcut-mcp) - A free, open-source MCP server that turns long videos into branded, captioned vertical shorts, with AI picking the moments.
+- [Slidecut](https://github.com/CancelYourSaas/slidecut-mcp) - A free, open-source MCP server that makes TikTok and Instagram photo slideshows, with AI writing the slides.
 - [CapCut](https://www.capcut.com) - Quick editing with templates and automatic captions.
 - [Shotcut](https://shotcut.org) - A free, open-source editor.
 - [Kdenlive](https://kdenlive.org) - A free, open-source editor with many effects.
