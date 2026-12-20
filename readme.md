@@ -48,6 +48,7 @@ Free tools come first in each section. Music and footage licences matter more th
 ## Captions
 
 - [Whisper](https://github.com/openai/whisper) - Open-source speech to text on your own computer.
+- [ReMynd](https://remyndai.com) - macOS app that gives your computer local photographic memory for you and your AI agents, with local audio transcription and MCP support.
 - [Subtitle Edit](https://www.nikse.dk/subtitleedit) - A free editor for subtitle files.
 
 ## Music and footage you may use
