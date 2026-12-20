@@ -38,6 +38,7 @@ Free tools come first in each section. Music and footage licences matter more th
 - [Audacity](https://www.audacityteam.org) - Free recording and editing of sound.
 - [Adobe Podcast](https://podcast.adobe.com) - Cleans up a voice recording.
 - [Auphonic](https://auphonic.com) - Levels and cleans podcast audio automatically.
+- [PitchShiftLab](https://pitchshiftlab.com) - Free browser-local tool for changing audio pitch, musical key, and tempo without uploading files.
 
 ## Thumbnails and graphics
 
