@@ -38,6 +38,7 @@ Free tools come first in each section. Music and footage licences matter more th
 - [Audacity](https://www.audacityteam.org) - Free recording and editing of sound.
 - [Adobe Podcast](https://podcast.adobe.com) - Cleans up a voice recording.
 - [Auphonic](https://auphonic.com) - Levels and cleans podcast audio automatically.
+- [Producer MCP](https://github.com/AceDataCloud/ProducerMCP) - Separates a track into vocal and instrumental stems through a metered audio API.
 
 ## Thumbnails and graphics
 
