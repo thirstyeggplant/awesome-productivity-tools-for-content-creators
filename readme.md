@@ -49,6 +49,7 @@ Free tools come first in each section. Music and footage licences matter more th
 
 - [Whisper](https://github.com/openai/whisper) - Open-source speech to text on your own computer.
 - [Subtitle Edit](https://www.nikse.dk/subtitleedit) - A free editor for subtitle files.
+- [VidTidy](https://vidtidy.cn) - Clean up your own videos online: AI removal of burned-in subtitles/watermarks plus HD restoration; freemium, 50 free credits on signup (listed after the free tools).
 
 ## Music and footage you may use
 
