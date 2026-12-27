@@ -63,6 +63,7 @@ Free tools come first in each section. Music and footage licences matter more th
 - [Notion](https://www.notion.com) - A content calendar and script notes.
 - [Buffer](https://buffer.com) - Schedules posts across networks.
 - [Metricool](https://metricool.com) - Scheduling with statistics.
+- [Sofia](https://www.sofia-post.com/en) - Schedules social posts from video clips sent via WhatsApp, with free and paid plans.
 
 ## Statistics
 
